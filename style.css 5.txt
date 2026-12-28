@@ -1,0 +1,92 @@
+*{
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+header{
+   position: fixed;
+   width: 100%;
+   padding: 10px 100px;
+   background: transparent;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   z-index: 100;
+   background-color: rgb(101, 159, 209);
+}
+ 
+.navbar a {
+   position: relative;
+   font-size: 18px;
+   color: rgb(148, 202, 255);
+   font-weight: 500;
+   text-decoration: none;
+   margin-left: 40px;
+}
+ 
+ 
+.navbar a::before{
+   content: '';
+   position: absolute;
+   top: 100%;
+   left: 0;
+   width: 0%;
+   height: 2px;
+   background: rgb(185, 223, 255);
+   transition: .3s;
+}
+ 
+ 
+.navbar a:hover{
+   color: #cbe3ff;
+}
+ 
+section{
+    background-color: lightblue;
+    border-radius: 15px;
+    margin-bottom: 50px;
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid lightblue;
+    box-shadow: 10px 10px 10px steelblue;
+    width:1000px;
+    margin-left:100px;
+    justify-content: center;
+    text-align:center;
+  }
+
+.section-cards div{
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px;
+    width: 250px;
+    box-shadow: 7px 7px 10px steelblue;
+    transition: transform 0.3s;
+
+}
+
+.section-cards{
+   display:flex;
+   justify-content: center;
+}
+
+.section-cards div:hover{
+   box-shadow:7px 7px 10px seagreen;
+   transform: translateY(-8px); 
+}
+ 
+.fas.fas.fa-star{
+   color:slateblue;
+   font-size:40px
+}
+
+.fas.fas.fa-tags{
+   color:slateblue;
+   font-size:40px
+}
+
+.fas.fas.fa-list{
+   color:slateblue;
+   font-size:40px
+}
+
